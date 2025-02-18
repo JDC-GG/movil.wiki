@@ -1,6 +1,7 @@
 # Nombre del grupo:
-## Nombre del proyecto: FaunaFinder
-## Integrantes:
+## Nombre del proyecto
+ FaunaFinder
+## Integrantes
 1. 
 2.
 3.
